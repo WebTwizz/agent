@@ -1,8 +1,8 @@
 # WebTwizz
 
-Build websites and web apps with AI from Claude, ChatGPT, Cursor, Codex, Gemini CLI or any MCP client, then publish them on a webtwizz.app address or your own domain.
+Build websites, web apps and iPhone and Android apps with AI from Claude, ChatGPT, Cursor, Codex, Gemini CLI or any MCP client, then publish them on a webtwizz.app address or your own domain, and send the apps to the App Store and Google Play.
 
-WebTwizz runs a hosted MCP server at `https://app.webtwizz.com/mcp`. Your agent describes what to build and WebTwizz builds it: landing pages, online stores, booking sites, portfolios, dashboards and web apps with sign-ins and a database. Everything is saved in your WebTwizz account, so you can open any site in the [WebTwizz editor](https://app.webtwizz.com) and keep going.
+WebTwizz runs a hosted MCP server at `https://app.webtwizz.com/mcp`. Your agent describes what to build and WebTwizz builds it: landing pages, online stores, booking sites, portfolios, dashboards and web apps with sign-ins and a database, and an iPhone and Android app next to any of them. Everything is saved in your WebTwizz account, so you can open any site in the [WebTwizz editor](https://app.webtwizz.com) and keep going.
 
 ## Connect in 30 seconds
 

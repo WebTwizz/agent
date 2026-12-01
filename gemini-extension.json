@@ -1,7 +1,7 @@
 {
   "name": "webtwizz",
   "version": "1.0.0",
-  "description": "Build, change and publish websites and web apps with WebTwizz from Gemini CLI",
+  "description": "Build, change and publish websites, web apps and iPhone and Android apps with WebTwizz from Gemini CLI",
   "contextFileName": "GEMINI.md",
   "mcpServers": {
     "webtwizz": {

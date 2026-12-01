@@ -1,6 +1,6 @@
 # WebTwizz for Hermes Agent
 
-Build, change and publish websites and web apps with [WebTwizz](https://webtwizz.com) from Hermes Agent: landing pages, online stores, booking sites, portfolios and web apps with sign-ins and a database. Publish to a webtwizz.app address or your own domain, undo changes, edit site data and sync with GitHub.
+Build, change and publish websites and web apps with [WebTwizz](https://webtwizz.com) from Hermes Agent: landing pages, online stores, booking sites, portfolios and web apps with sign-ins and a database, plus iPhone and Android apps next to them. Publish to a webtwizz.app address or your own domain, undo changes, edit site data and sync with GitHub.
 
 ## Install
 

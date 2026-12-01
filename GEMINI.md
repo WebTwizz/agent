@@ -1,6 +1,6 @@
 # WebTwizz
 
-WebTwizz builds real websites and web apps from a description, hosts them and publishes them. This extension connects Gemini CLI to the user's WebTwizz account over MCP.
+WebTwizz builds real websites and web apps from a description, hosts them and publishes them, and builds iPhone and Android apps alongside them. This extension connects Gemini CLI to the user's WebTwizz account over MCP.
 
 ## Signing in
 
