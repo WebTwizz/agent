@@ -1,7 +1,8 @@
 ---
 name: webtwizz
 description: "Build, change and publish websites, web apps and iPhone and Android apps with WebTwizz through its MCP server. Use when the user wants a website, landing page, online store, booking site, portfolio, web app or phone app built or changed, wants a site published or put on their own domain, or asks about their WebTwizz sites, data, versions or credits."
-last-updated: 2026-12-01
+metadata:
+  last-updated: 2026-12-01
 ---
 
 # WebTwizz
