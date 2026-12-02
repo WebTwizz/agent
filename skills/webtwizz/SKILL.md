@@ -1,13 +1,13 @@
 ---
 name: webtwizz
-description: "Build, change and publish websites, web apps and iPhone and Android apps with WebTwizz through its MCP server. Use when the user wants a website, landing page, online store, booking site, portfolio, web app or phone app built or changed, wants a site published or put on their own domain, or asks about their WebTwizz sites, data, versions or credits."
+description: "Build, change and publish websites, web apps and mobile apps (iPhone and Android) with WebTwizz through its MCP server. Use when the user wants a website, landing page, online store, booking site, portfolio, web app or phone app built or changed, wants a site published or put on their own domain, or asks about their WebTwizz sites, data, versions or credits."
 metadata:
   last-updated: 2026-12-01
 ---
 
 # WebTwizz
 
-[WebTwizz](https://webtwizz.com) builds real websites and web apps from a description, hosts them and publishes them, and builds iPhone and Android apps alongside them. Sites can have sign-ins, a database and file uploads built in, or use accounts the user already has, like Stripe and Supabase. Everything is saved in the user's WebTwizz account, so they can open any site in the WebTwizz editor and keep going.
+[WebTwizz](https://webtwizz.com) builds real websites and web apps from a description, hosts them and publishes them, and builds mobile apps for iPhone and Android alongside them. Sites can have sign-ins, a database and file uploads built in, or use accounts the user already has, like Stripe and Supabase. Everything is saved in the user's WebTwizz account, so they can open any site in the WebTwizz editor and keep going.
 
 The tools in this skill come from the WebTwizz MCP server at `https://app.webtwizz.com/mcp`.
 
@@ -38,7 +38,7 @@ Signing in opens a browser. A free WebTwizz account is enough to start: the user
 - To start from a ready-made design, use `list-templates`, look closer with `show-template`, then pass the template's slug to `create-site`.
 - Every `site_id` also takes the site's name, so when the user names a site there's no need to list sites first. `list-sites` shows their sites when they don't.
 
-## Phone apps
+## Mobile apps
 
 - A project can have an iPhone and Android app next to its website. Say so in the `create-site` brief, or use `edit-site` with `part: "app"` to add one to a site or change it.
 - `show-preview` and `screenshot-site` take `part: "app"` to show the app; `path` is then one of its screens, like `/bookings`. `get-site` lists the app's screens and what the App Store and Google Play still need.

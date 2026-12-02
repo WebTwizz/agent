@@ -1,8 +1,8 @@
 {
   "name": "webtwizz",
   "displayName": "WebTwizz",
-  "version": "1.1.0",
-  "description": "Build and change websites and web apps with WebTwizz from your AI agent: landing pages, online stores, booking sites, portfolios and web apps with sign-ins and a database. Publish to a webtwizz.app address or your own domain, undo changes, edit site data and sync with GitHub. Projects can have an iPhone and Android app too.",
+  "version": "1.1.1",
+  "description": "Build and change websites, web apps and mobile apps with WebTwizz from your AI agent: landing pages, online stores, booking sites, portfolios and web apps with sign-ins and a database, plus iPhone and Android apps next to them. Publish to a webtwizz.app address or your own domain, undo changes, edit site data and sync with GitHub.",
   "author": {
     "name": "WebTwizz",
     "email": "support@webtwizz.com",

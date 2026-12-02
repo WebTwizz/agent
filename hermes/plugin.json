@@ -2,7 +2,7 @@
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "webtwizz",
   "version": "1.0.0",
-  "description": "Build, change and publish websites and web apps with WebTwizz from Hermes Agent: landing pages, online stores, booking sites and web apps with sign-ins and a database, plus iPhone and Android apps next to them. Signs in to your WebTwizz account in the browser.",
+  "description": "Build, change and publish websites, web apps and mobile apps with WebTwizz from Hermes Agent: landing pages, online stores, booking sites and web apps with sign-ins and a database, plus iPhone and Android apps next to them. Signs in to your WebTwizz account in the browser.",
   "author": {
     "name": "WebTwizz",
     "email": "support@webtwizz.com",
